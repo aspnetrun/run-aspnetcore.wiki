@@ -1,0 +1,1 @@
+You can check full repository documentations and step by step development of **100+ page eBook PDF** from here - **http://www.aspnetrun.com/Book**. Also detail introduction of book and project structure exists on **[github wiki](https://github.com/aspnetrun/run-core/wiki)**. 
