@@ -6,6 +6,11 @@
   * **[Build](https://github.com/aspnetrun/run-core/wiki/Build)**
   * **[Usage](https://github.com/aspnetrun/run-core/wiki/Usage)**
     * **[Test](https://github.com/aspnetrun/run-core/wiki/Test)**
+* **[Principles](https://github.com/aspnetrun/run-core/wiki/Principles)**
+  * **[Clean Architecture](https://github.com/aspnetrun/run-core/wiki/CleanArchitecture)**
+  * **[Dependency Inversion Principle (DIP)](https://github.com/aspnetrun/run-core/wiki/DIP)**
+  * **[Separation of Concerns (SoC)](https://github.com/aspnetrun/run-core/wiki/SOC)**
+  * **[SOLID](https://github.com/aspnetrun/run-core/wiki/SOLID)**
 * **[Layered Architecture](https://github.com/aspnetrun/run-core/wiki/LayeredArchitecture)**
   * **[Structure of Project](https://github.com/aspnetrun/run-core/wiki/StructureofProject)**
   * **[Core Layer](https://github.com/aspnetrun/run-core/wiki/CoreLayer)**
