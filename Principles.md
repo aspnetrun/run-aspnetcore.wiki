@@ -1,0 +1,1 @@
+In this module, we will explain design principles which used in repository.
