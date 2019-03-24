@@ -1,0 +1,2 @@
+Includes **Entity Framework Core Context** and tables in this folder. When new entity created, it should add to context and configure in context.
+The Infrastructure project depends on Microsoft.**EntityFrameworkCore.SqlServer** and EF.Core related nuget packages, you can check nuget packages of Infrastructure layer. If you want to change your data access layer, it can easily be replaced with a lighter-weight ORM like Dapper. 
