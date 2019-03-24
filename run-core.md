@@ -1,4 +1,3 @@
-# run-core
 Here is CRUD operations of aspnetrun-core template project;
 
 ![Recordit GIF](http://g.recordit.co/LJCyYfQEpX.gif)
