@@ -7,7 +7,7 @@
   * **[Usage](https://github.com/aspnetrun/run-core/wiki/Usage)**
 * **[MPA or SPA](https://github.com/aspnetrun/run-core/wiki/MPAorSPA)**
 * **[Design Principles](https://github.com/aspnetrun/run-core/wiki/Principles)**
-  * **[Dependency Inversion Principle (DIP)](https://github.com/aspnetrun/run-core/wiki/DIP)**
+  * **[Dependency Inversion Principle (DIP)](https://github.com/aspnetrun/run-core/wiki/Dependency-Inversion-Principles-(DIP))**
   * **[Separation of Concerns (SoC)](https://github.com/aspnetrun/run-core/wiki/SOC)**
   * **[Don't Repeat Yourself (DRY)](https://github.com/aspnetrun/run-core/wiki/DRY)**
   * **[Persistence Ignorance](https://github.com/aspnetrun/run-core/wiki/PI)**
