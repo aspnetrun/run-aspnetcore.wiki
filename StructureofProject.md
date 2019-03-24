@@ -1,0 +1,27 @@
+Repository include layers divided by **4 project**;
+* Core
+    * Entities    
+    * Interfaces
+    * Specifications
+    * ValueObjects
+    * Exceptions
+* Application    
+    * Interfaces    
+    * Services
+    * Dtos
+    * Mapper
+    * Exceptions
+* Infrastructure
+    * Data
+    * Repository
+    * Services
+    * Migrations
+    * Logging
+    * Exceptions
+* Web
+    * Interfaces
+    * Services
+    * Pages
+    * ViewModels
+    * Extensions
+    * Mapper
