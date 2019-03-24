@@ -1,0 +1,1 @@
+This project is deployed on Azure. See the project running on Azure in [here](aspnetrun.com).
