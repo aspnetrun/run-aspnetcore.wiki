@@ -1,0 +1,1 @@
+Step by step development processes of aspnetrun-core repository.
