@@ -1,0 +1,1 @@
+EF Repository and Specification implementation. This class responsible to create queries, includes, where conditions etc..
