@@ -33,14 +33,12 @@
   * **[Application Layer](https://github.com/aspnetrun/run-core/wiki/ApplicationLayer)**
   * **[Web Layer](https://github.com/aspnetrun/run-core/wiki/WebLayer)**
   * **[Test Layer](https://github.com/aspnetrun/run-core/wiki/TestLayer)**
-
 * **[ASP.NET Core Review](https://github.com/aspnetrun/run-core/wiki/CoreReview)**
   * **[Entity Framework Core](https://github.com/aspnetrun/run-core/wiki/EFCore)**
   * **[Razor Pages](https://github.com/aspnetrun/run-core/wiki/RazorPages)**
 * **[Development of AspnetRun-Core](https://github.com/aspnetrun/run-core/wiki/DevelopmentCore)**
 * **[Build Your Project with AspnetRun-Core](https://github.com/aspnetrun/run-core/wiki/BuildCore)**
 * **[Test AspnetRun-Core](https://github.com/aspnetrun/run-core/wiki/TestCore)**
-
 * **[Technologies](https://github.com/aspnetrun/run-core/wiki/Technologies)**
 * **[Architecture](https://github.com/aspnetrun/run-core/wiki/Architecture)**
 * **[Disclaimer](https://github.com/aspnetrun/run-core/wiki/Disclaimer)**
@@ -48,4 +46,3 @@
   * **[Azure](https://github.com/aspnetrun/run-core/wiki/Azure)**
   * **[IIS](https://github.com/aspnetrun/run-core/wiki/IIS)**
 * **[RoapMap](https://github.com/aspnetrun/run-core/wiki/RoapMap)**
-
