@@ -5,7 +5,6 @@
   * **[Prerequisites](https://github.com/aspnetrun/run-core/wiki/Prerequisites)**
   * **[Build](https://github.com/aspnetrun/run-core/wiki/Build)**
   * **[Usage](https://github.com/aspnetrun/run-core/wiki/Usage)**
-    * **[Test](https://github.com/aspnetrun/run-core/wiki/Test)**
 * **[MPA or SPA](https://github.com/aspnetrun/run-core/wiki/MPAorSPA)**
 * **[Design Principles](https://github.com/aspnetrun/run-core/wiki/Principles)**
   * **[Dependency Inversion Principle (DIP)](https://github.com/aspnetrun/run-core/wiki/DIP)**
