@@ -1,4 +1,3 @@
-# AspnetRun Repositories
 There are **2 types** of aspnetrun repositories;
 * **[run-core](https://github.com/aspnetrun/run-core)** - intented to building Multi-Page Web Applications(MPA) using ASP.NET Core & EF.Core and Razor Pages templates. **YOU ARE HERE.**
 * **[run-angular](https://github.com/aspnetrun/run-angular)** - intented to building Single-Page Web Applications(SPA) using ASP.NET Core & EF.Core, Web API Project and Angular for frontend framework. 
