@@ -1,0 +1,1 @@
+With the announcement of .Net Core, Microsoft continues to develop the core versions of all the products it is developing under the framework of .Net Framework and the Entity Framework Core is one of them. With the latest version, it was the fastest ORM in benchmark tests.
