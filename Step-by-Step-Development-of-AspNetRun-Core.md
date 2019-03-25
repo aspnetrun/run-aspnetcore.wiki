@@ -447,21 +447,255 @@ public class CategoryPageService : ICategoryPageService
 ```
 
 ### Developing Razor Pages
+The final part of UI implementation is Razor Pages. So we should create a Product and Category folder into Pages folder.
+And in these folder, create cshtml razor pages with Index-Create-Edit-Delete pages in order to building web pages.
 
+Lets create with Index page;
+
+Html Part;
+
+```csharp
+@page
+@model AspnetRun.Web.Pages.Product.IndexModel
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Product List</h1>
+
+<form method="get">
+    <div class="form-group">
+        <div class="input-group">
+            <input type="search" class="form-control" asp-for="SearchTerm" />
+            <span class="input-group-btn">
+                <button class="btn btn-default">
+                    Search
+                </button>
+            </span>
+        </div>
+    </div>
+</form>
+
+<p>
+    <a asp-page="Create">Create New</a>
+</p>
+
+<table class="table table-hover">
+    <thead>
+        <tr>
+            <th scope="col">Id</th>
+            <th scope="col">Name</th>
+            <th scope="col">UnitPrice</th>
+            <th scope="col">Category</th>
+            <th scope="col">Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var product in Model.ProductList)
+        {
+            <tr>
+                <th scope="row">@product.Id</th>
+                <td>@product.ProductName</td>
+                <td>@product.UnitPrice</td>
+                <td>@product.Category.CategoryName</td>
+                <td>
+                    <a class="btn"
+                       asp-page="./Details"
+                       asp-route-productId="@product.Id">
+                        Details
+                    </a>
+                    <a class="btn"
+                       asp-page="./Edit"
+                       asp-route-productId="@product.Id">
+                        Edit
+                    </a>
+                    <a class="btn"
+                       asp-page="./Delete"
+                       asp-route-productId="@product.Id">
+                        Delete
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+```
+
+IndexModel.cs
+
+```csharp
+ public class IndexModel : PageModel
+    {
+        private readonly IProductPageService _productPageService;
+
+        public IndexModel(IProductPageService productPageService)
+        {
+            _productPageService = productPageService ?? throw new ArgumentNullException(nameof(productPageService));
+        }
+
+        public IEnumerable<ProductViewModel> ProductList { get; set; } = new List<ProductViewModel>();
+
+        [BindProperty(SupportsGet = true)]
+        public string SearchTerm { get; set; }
+
+        public async Task<IActionResult> OnGetAsync()
+        {
+            ProductList = await _productPageService.GetProducts(SearchTerm);
+            return Page();
+        }
+    }
+```
+
+Lets continue with Create Page;
+
+Html Part ;
+
+```csharp
+@page
+@model AspnetRun.Web.Pages.Product.CreateModel
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h1>Create</h1>
+
+<h4>Product</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="Product.ProductName" class="control-label"></label>
+                <input asp-for="Product.ProductName" class="form-control" />
+                <span asp-validation-for="Product.ProductName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Product.QuantityPerUnit" class="control-label"></label>
+                <input asp-for="Product.QuantityPerUnit" class="form-control" />
+                <span asp-validation-for="Product.QuantityPerUnit" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Product.UnitPrice" class="control-label"></label>
+                <input asp-for="Product.UnitPrice" class="form-control" />
+                <span asp-validation-for="Product.UnitPrice" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Product.UnitsInStock" class="control-label"></label>
+                <input asp-for="Product.UnitsInStock" class="form-control" />
+                <span asp-validation-for="Product.UnitsInStock" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Product.UnitsOnOrder" class="control-label"></label>
+                <input asp-for="Product.UnitsOnOrder" class="form-control" />
+                <span asp-validation-for="Product.UnitsOnOrder" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Product.ReorderLevel" class="control-label"></label>
+                <input asp-for="Product.ReorderLevel" class="form-control" />
+                <span asp-validation-for="Product.ReorderLevel" class="text-danger"></span>
+            </div>
+            <div class="form-group form-check">
+                <label class="form-check-label">
+                    <input class="form-check-input" asp-for="Product.Discontinued" /> @Html.DisplayNameFor(model => model.Product.Discontinued))
+                </label>
+            </div>
+            <div class="form-group">
+                <label asp-for="Product.CategoryId" class="control-label"></label>
+                <select asp-for="Product.CategoryId" class ="form-control" asp-items="ViewBag.CategoryId"></select>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-page="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}
+
+```
+
+CreateModel.cs;
+
+```csharp
+public class CreateModel : PageModel
+    {
+        private readonly IProductPageService _productPageService;
+
+        public CreateModel(IProductPageService productPageService)
+        {
+            _productPageService = productPageService ?? throw new ArgumentNullException(nameof(productPageService));
+        }
+
+        public async Task<IActionResult> OnGetAsync()
+        {
+            var categories = await _productPageService.GetCategories();
+            ViewData["CategoryId"] = new SelectList(categories, "Id", "CategoryName");
+            return Page();
+        }
+
+        [BindProperty]
+        public ProductViewModel Product { get; set; }
+
+        public async Task<IActionResult> OnPostAsync()
+        {
+            if (!ModelState.IsValid)
+            {
+                return Page();
+            }
+
+            Product = await _productPageService.CreateProduct(Product);
+            return RedirectToPage("./Index");
+        }
+    }
+```
 
 
 ### Add Depency Injections into Startup.cs 
 
-So the above section we were defined custom repository interfaces, so in this layer we should implement them.
-
-> Its not mandatory to create and implement repository classes, IAsyncRepository and its implementation class AspnetRunRepository.cs is cover all crud operations. So if you have custom database requirements than you should choose this way.
-
-
-
-
+In order to use all implementations properly, we should add dependecies with using ASP.NET Core Default DI classes. So for this implementation we should write all dependencies in Startup.cs ConfigureAspnetRunServices method;
 
 ```csharp
+private void ConfigureAspnetRunServices(IServiceCollection services)
+        {
+            // Add Core Layer
+            services.Configure<AspnetRunSettings>(Configuration);
+
+            // Add Infrastructure Layer
+            ConfigureDatabases(services);
+            services.AddScoped(typeof(IAsyncRepository<>), typeof(AspnetRunRepository<>));
+            services.AddScoped<IProductRepository, ProductRepository>();
+            services.AddScoped<ICategoryRepository, CategoryRepository>();
+            services.AddScoped(typeof(IAppLogger<>), typeof(LoggerAdapter<>));
+
+            // Add Application Layer
+            services.AddScoped<IProductAppService, ProductAppService>();
+            services.AddScoped<ICategoryAppService, CategoryAppService>();
+
+            // Add Web Layer
+            services.AddAutoMapper(); // Add AutoMapper
+            services.AddScoped<IIndexPageService, IndexPageService>();
+            services.AddScoped<IProductPageService, ProductPageService>();
+            services.AddScoped<ICategoryPageService, CategoryPageService>();
+
+            // Add Miscellaneous
+            services.AddHttpContextAccessor();
+            services.AddHealthChecks()
+                .AddCheck<IndexPageHealthCheck>("home_page_health_check");
+        }
 ```
+
+> This step is very important in order to run application. Without giving implementations Asp.Net Core can not find implemented class and will raised the error.
+
 
 
 
