@@ -15,7 +15,7 @@
   * **[SOLID](https://github.com/aspnetrun/run-core/wiki/SOLID)**
   * **[Domain Driven Design (DDD)](https://github.com/aspnetrun/run-core/wiki/Domain-Driven-Design-(DDD))**
 * **[Design Patterns](https://github.com/aspnetrun/run-core/wiki/Patterns)**
-  * **[Repository Design Pattern](https://github.com/aspnetrun/run-core/wiki/Repository)**
+  * **[Repository Design Pattern](https://github.com/aspnetrun/run-core/wiki/Repository-Pattern)**
   * **[Specification Design Pattern](https://github.com/aspnetrun/run-core/wiki/Specification)**
 * **[Clean Architecture](https://github.com/aspnetrun/run-core/wiki/CleanArchitecture)**
   * **[Layered Architecture](https://github.com/aspnetrun/run-core/wiki/LayeredArchitecture)**
