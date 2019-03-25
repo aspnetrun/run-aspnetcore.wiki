@@ -15,7 +15,7 @@ Entities correspond to a concept in our domain. Domain Driven Design (DDD) is st
 The combination of entities **associated with each other** to achieve a business rule or flow is defined as **Aggregate**. Entities, which are just an object on their own, form Aggregate by accessing a transactional integrity within the work sharing.
 Within this structure, an executive entity is selected to ensure the coordination of other entities. This selection points to the **Aggregate Root** in the aggregate. In Domain Driven Design (DDD), ARs do not directly or indirectly communicate with Entity in another AR and do not include their references. ARs should only communicate with each other.
 
-Bounded Context
+**Bounded Context**
 
 A recommended approach to use in Domain Driven Design (DDD) complex systems. The complex may contain **sub domains** within a domain. It should also include Domain Driven Design (DDD). Example of e-commerce site;
 · Order management
