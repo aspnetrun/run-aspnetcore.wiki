@@ -35,7 +35,7 @@
 * **[ASP.NET Core Review](https://github.com/aspnetrun/run-core/wiki/Asp.Net-Core-Review)**
   * **[Entity Framework Core](https://github.com/aspnetrun/run-core/wiki/Entity-Framework-Core)**
   * **[Razor Pages](https://github.com/aspnetrun/run-core/wiki/RazorPages)**
-* **[Development of AspnetRun-Core](https://github.com/aspnetrun/run-core/wiki/DevelopmentCore)**
+* **[Step by Step Development of AspnetRun-Core](https://github.com/aspnetrun/run-core/wiki/Step-by-Step-Development-of-AspNetRun-Core)**
 * **[Build Your Project with AspnetRun-Core](https://github.com/aspnetrun/run-core/wiki/BuildCore)**
 * **[Test AspnetRun-Core](https://github.com/aspnetrun/run-core/wiki/TestCore)**
 * **[Technologies](https://github.com/aspnetrun/run-core/wiki/Technologies)**
