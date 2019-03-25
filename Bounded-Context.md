@@ -1,0 +1,2 @@
+Although the Entities represent an object in their own right, there will be situations in real life that are often required to be done in a collaborative manner. The combination of more than one Entity related to each other to perform the rule is defined as 'Aggregate'.
+When all AR (Aggregate Roots) are examined within the framework of business rules, logically the most closely related ones start to form a more clearly defined group. This grouped ARs are called “Bounded Context“. Each AR and Entity have a meaning in this cluster and have a clear responsibility.
