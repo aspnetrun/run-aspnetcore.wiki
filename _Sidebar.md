@@ -33,7 +33,7 @@
   * **[Web Layer](https://github.com/aspnetrun/run-core/wiki/WebLayer)**
   * **[Test Layer](https://github.com/aspnetrun/run-core/wiki/TestLayer)**
 * **[ASP.NET Core Review](https://github.com/aspnetrun/run-core/wiki/Asp.Net-Core-Review)**
-  * **[Entity Framework Core](https://github.com/aspnetrun/run-core/wiki/EFCore)**
+  * **[Entity Framework Core](https://github.com/aspnetrun/run-core/wiki/Entity-Framework-Core)**
   * **[Razor Pages](https://github.com/aspnetrun/run-core/wiki/RazorPages)**
 * **[Development of AspnetRun-Core](https://github.com/aspnetrun/run-core/wiki/DevelopmentCore)**
 * **[Build Your Project with AspnetRun-Core](https://github.com/aspnetrun/run-core/wiki/BuildCore)**
