@@ -2,6 +2,7 @@
 
 I want to continue with a code example to understand the pattern. In repository Specification Pattern implemented by interface definition ;
 
+```csharp
 public interface ISpecification<T>
     {
         Expression<Func<T, bool>> Criteria { get; }
@@ -14,3 +15,4 @@ public interface ISpecification<T>
         int Skip { get; }
         bool isPagingEnabled { get; }
     }
+```
