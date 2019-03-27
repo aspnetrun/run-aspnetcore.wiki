@@ -11,7 +11,7 @@
   * **[Separation of Concerns (SoC)](https://github.com/aspnetrun/run-core/wiki/Separation-of-Concerns-(SoC))**
   * **[Don't Repeat Yourself (DRY)](https://github.com/aspnetrun/run-core/wiki/Don%E2%80%99t-Repeat-Yourself-(DRY))**
   * **[Persistence Ignorance](https://github.com/aspnetrun/run-core/wiki/Persistence-Ignorance-(PI))**
-  * **[Bounded Contexts](https://github.com/aspnetrun/run-core/wiki/BC)**
+  * **[Bounded Contexts](https://github.com/aspnetrun/run-aspnetcore/wiki/Bounded-Context)**
   * **[SOLID](https://github.com/aspnetrun/run-core/wiki/SOLID)**
   * **[Domain Driven Design (DDD)](https://github.com/aspnetrun/run-core/wiki/Domain-Driven-Design-(DDD))**
 * **[Design Patterns](https://github.com/aspnetrun/run-core/wiki/Patterns)**
