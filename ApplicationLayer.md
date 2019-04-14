@@ -51,28 +51,28 @@ Then the implementation of application layer would be something like below code 
 
 ```csharp
 public async void AssignIssueToUser(AssignIssueToUserInput input)
-        {
-            // authorization
-            AuthorizationService.CheckPermission("TaskAssignmentPermission");
+{
+	// authorization
+	AuthorizationService.CheckPermission("TaskAssignmentPermission");
 
-            // validation
-            _validationService.Validate(input);
+	// validation
+	_validationService.Validate(input);
 
-            // domain
-            var user = await _userRepository.GetByIdAsync(input.UserId);
-            var issue = await _issueRepository.GetByIdAsync(input.IssueId);
+	// domain
+	var user = await _userRepository.GetByIdAsync(input.UserId);
+	var issue = await _issueRepository.GetByIdAsync(input.IssueId);
 
-            issue.AssignTo(user, _issueAssignmentPolicy);
-            await _issueRepository.UpdateAsync(issue);
+	issue.AssignTo(user, _issueAssignmentPolicy);
+	await _issueRepository.UpdateAsync(issue);
 
 
-            // notification
-            if (SessionService.UserId != user.Id)
-            {
-                _userEmailer.IssueAssigned(user, issue);
-            }
-            
-            // logging
-            _logger.LogInformation($"Assigned issue {issue} to user {user}");            
-        }
+	// notification
+	if (SessionService.UserId != user.Id)
+	{
+		_userEmailer.IssueAssigned(user, issue);
+	}
+	
+	// logging
+	_logger.LogInformation($"Assigned issue {issue} to user {user}");            
+}
 ```
