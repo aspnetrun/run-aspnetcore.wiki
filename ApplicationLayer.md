@@ -47,3 +47,32 @@ Beyond this developments, also there are main components should be handled in Ap
 * **Exception Management**
 
 So in this layer we have these cross-cutting activities which provide to manage your application. You will authorize your application in this layer, you should apply your validations in here, you should manage application session and publish notifications from application layer with exception management.
+Then the implementation of application layer would be something like below code block;
+
+```csharp
+public async void AssignIssueToUser(AssignIssueToUserInput input)
+        {
+            // authorization
+            AuthorizationService.CheckPermission("TaskAssignmentPermission");
+
+            // validation
+            _validationService.Validate(input);
+
+            // domain
+            var user = await _userRepository.GetByIdAsync(input.UserId);
+            var issue = await _issueRepository.GetByIdAsync(input.IssueId);
+
+            issue.AssignTo(user, _issueAssignmentPolicy);
+            await _issueRepository.UpdateAsync(issue);
+
+
+            // notification
+            if (SessionService.UserId != user.Id)
+            {
+                _userEmailer.IssueAssigned(user, issue);
+            }
+            
+            // logging
+            _logger.LogInformation($"Assigned issue {issue} to user {user}");            
+        }
+```
