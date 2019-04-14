@@ -51,7 +51,7 @@ So in this layer we have these cross-cutting activities which provide to manage 
 Then the **implementation of application layer** would be something like below code block;
 
 ```csharp
-public async void AssignIssueToUser(AssignIssueToUserInput input)
+public async Task AssignIssueToUser(AssignIssueToUserInput input)
 {
 	// authorization
 	AuthorizationService.CheckPermission("TaskAssignmentPermission");
