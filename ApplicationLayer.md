@@ -35,3 +35,15 @@ public class ProductAppService : IProductAppService
 }
 ```
 In this layer we can add validation , authorization, logging, exception handling etc. -- cross cutting activities should be handled in here.
+
+### Application Layer Components
+
+Beyond this developments, also there are main components should be handled in Application layer;
+
+* **Authorization Management**
+* **Validation Management**
+* **Session Management**
+* **Notification Management**
+* **Exception Management**
+
+So in this layer we have these cross-cutting activities which provide to manage your application. You will authorize your application in this layer, you should apply your validations in here, you should manage application session and publish notifications from application layer with exception management.
