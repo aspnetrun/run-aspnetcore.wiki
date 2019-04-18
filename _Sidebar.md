@@ -24,7 +24,7 @@
     * **[Entities](https://github.com/aspnetrun/run-core/wiki/Entities)**
     * **[Interfaces](https://github.com/aspnetrun/run-core/wiki/Interfaces)**
     * **[Specifications](https://github.com/aspnetrun/run-core/wiki/Specifications)**
-    * **[Business Rules-Domain Policy](https://github.com/aspnetrun/run-core/wiki/BusinessRuleDomainPolicy)**
+    * **[Business Rules-Domain Policy](https://github.com/aspnetrun/run-core/wiki/Implementing-Business-Rules-Domain-Policies)**
   * **[Infrastructure Layer](https://github.com/aspnetrun/run-core/wiki/InfrastructureLayer)**
     * **[Data](https://github.com/aspnetrun/run-core/wiki/Data)**
     * **[Migrations](https://github.com/aspnetrun/run-core/wiki/Migrations)**
