@@ -75,6 +75,15 @@ Now that we have object interaction and responsibilities diagram in place we can
 
 Methods, class names, dependencies, interfaces and compositions should be defined as per conceptual responsibility diagram. And we should define methods the main objects. For example **ShoppingCart.cs** should have **AddItemToCart, GetItem** vs.. methods.
 
+#### **Business Rules - Domain Policies :**
+When you are implementing the domain related functions, there should be some **rules** to be apply. So after defining your class and methods also we need to clarify **exceptional cases** with **defining business rules, domain policies**;
+
+* Shopping cart should not have more then 5 item.
+* Shopping cart item quantity should not have more then 10.
+* Order address must be mandatory.
+
+
+
 So after this analysis we can **start coding** and develop our model to code. **Lets continue..**
 
 
