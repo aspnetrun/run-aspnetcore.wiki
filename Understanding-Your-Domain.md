@@ -80,7 +80,8 @@ When you are implementing the domain related functions, there should be some **r
 
 * Shopping cart should not have more then 5 item.
 * Shopping cart item quantity should not have more then 10.
-* Order address must be mandatory.
+* All orders must have a non-empty delivery address. 
+* The day of delivery cannot be Sunday.
 
 
 
