@@ -3,7 +3,7 @@ So this **run-aspnetcore** is a base repository but we are implementing this bas
 
 > This page mostly referring the ZAN KAVTASKIN - [Applied Domain-Driven Design (DDD), Part 0 - Requirements and Modelling](http://www.zankavtaskin.com/2014/12/applied-domain-driven-design-ddd-part-0.html) 
 
-Lets analysis e-commerce domain in order to provide our development roadmap.
+Lets analysis **e-commerce domain** in order to provide our development **roadmap**.
 
 ### Requirements and Modelling
 
@@ -75,7 +75,7 @@ Now that we have object interaction and responsibilities diagram in place we can
 
 Methods, class names, dependencies, interfaces and compositions should be defined as per conceptual responsibility diagram. And we should define methods the main objects. For example **ShoppingCart.cs** should have **AddItemToCart, GetItem** vs.. methods.
 
-So after this analysis we can start coding and develop our model to code. Lets continue..
+So after this analysis we can **start coding** and develop our model to code. **Lets continue..**
 
 
 > This page mostly referring the ZAN KAVTASKIN - [Applied Domain-Driven Design (DDD), Part 0 - Requirements and Modelling](http://www.zankavtaskin.com/2014/12/applied-domain-driven-design-ddd-part-0.html) 
