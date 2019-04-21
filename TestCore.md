@@ -6,6 +6,15 @@ So lets start to build test projects.
 
 ## AspnetRun.Core.Tests
 
-This project dep
+This project for testing project of AspnetRun.Core class library project. So it should be test includings of this AspnetRun.Core class library classes.
+
+The main folder structure of AspnetRun.Core.Tests project are should have below folders;
+* Builder 
+* Entities
+* Specifications
+
+So in example of Entities test **ProductTests.cs** class includes some of use case of Product entity.
+
+
 
 Test Driven Development (TDD) of repository.
