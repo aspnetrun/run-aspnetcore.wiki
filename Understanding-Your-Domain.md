@@ -87,6 +87,63 @@ When you are implementing the domain related functions, there should be some **r
 
 So after this analysis we can **start coding** and develop our model to code. **Lets continue..**
 
+### Where We Start Coding
+
+After defining verbs of project, its good to start coding from Application layer. Because in Application Layer we are building application use cases and its good starting point of over the AspNetRun template codes.
+For example lets check for below verbs;
+
+**Verbs:**
+* Filter products by brand, category and supplier
+* Put products in to the shopping cart
+
+So for the first verb directly we can add related methods into **IProductAppService.cs** class in below way. If there is no application layer interface we should add this interface into Application-Interfaces folder.
+
+```csharp
+ public interface IProductAppService
+    {
+....
+        Task<IEnumerable<ProductDto>> GetProductByBrand(int brandId);
+        Task<IEnumerable<ProductDto>> GetProductBySupplier(int supplierId);
+....
+    }
+```
+
+So by this way, we will continue to implement this interface in Application-Services folder.
+
+```csharp
+public class ProductAppService : IProductAppService
+{
+	public async Task<IEnumerable<ProductDto>> GetProductByCategory(int categoryId)
+	{
+		var productList = await _productRepository.GetProductByCategoryAsync(categoryId);
+		var mapped = ObjectMapper.Mapper.Map<IEnumerable<ProductDto>>(productList);
+		return mapped;
+	}
+
+	public Task<IEnumerable<ProductDto>> GetProductByBrand(int brandId)
+	{
+		// TODOX : develop
+		throw new NotImplementedException();
+	}
+
+	public Task<IEnumerable<ProductDto>> GetProductBySupplier(int supplierId)
+	{
+		// TODOX : develop
+		throw new NotImplementedException();
+	}
+}
+```
+When we try to implement this methods, figure out that we should also create **_productRepository methods** as expected way and so on. Developments of AspNetRun web application should continue like that. After finished back-end side, we should call this application methods **from Web projects**. But you got **the idea of starting point of developments** from business requirements with making analysis.
+
+For example the **second verb** classes should become as below;
+
+* Verb : **Put products** in to the **shopping cart**
+* Classes : 
+  * **IShoppingCartAppService.cs - AddToShoppingCart** method. 
+  * Implementation of this method in **ShoppingCartAppService.cs - AddToShoppingCart**. 
+  * Preparing shopping cart item insert method in **IShoppingCartRepository** in **Core layer**.
+  * Implementation of this method in **ShoppingCartRepository.cs** in **Infrastructure layer**. 
+
 
 > This page mostly referring the ZAN KAVTASKIN - [Applied Domain-Driven Design (DDD), Part 0 - Requirements and Modelling](http://www.zankavtaskin.com/2014/12/applied-domain-driven-design-ddd-part-0.html) 
 
