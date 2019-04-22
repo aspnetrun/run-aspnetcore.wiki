@@ -89,7 +89,7 @@ So after this analysis we can **start coding** and develop our model to code. **
 
 ### Where We Start Coding
 
-After defining verbs of project, its good to start coding from Application layer. Because in Application Layer we are building application use cases and its good starting point of over the AspNetRun template codes.
+After defining verbs of project, its good to start coding from **Application layer**. Because in **Application Layer** we are **building application use cases** and its **good starting point** of over the **AspNetRun template codes**.
 For example lets check for below verbs;
 
 **Verbs:**
@@ -139,8 +139,8 @@ For example the **second verb** classes should become as below;
 
 * Verb : **Put products** in to the **shopping cart**
 * Classes : 
-  * **IShoppingCartAppService.cs - AddToShoppingCart** method. 
-  * Implementation of this method in **ShoppingCartAppService.cs - AddToShoppingCart**. 
+  * **IShoppingCartAppService.cs - AddToShoppingCart** method in **Application layer**. 
+  * Implementation of this method in **ShoppingCartAppService.cs - AddToShoppingCart** in **Application layer**. 
   * Preparing shopping cart item insert method in **IShoppingCartRepository** in **Core layer**.
   * Implementation of this method in **ShoppingCartRepository.cs** in **Infrastructure layer**. 
 
