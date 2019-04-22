@@ -145,5 +145,7 @@ For example the **second verb** classes should become as below;
   * Implementation of this method in **ShoppingCartRepository.cs** in **Infrastructure layer**. 
 
 
+
+
 > This page mostly referring the ZAN KAVTASKIN - [Applied Domain-Driven Design (DDD), Part 0 - Requirements and Modelling](http://www.zankavtaskin.com/2014/12/applied-domain-driven-design-ddd-part-0.html) 
 
