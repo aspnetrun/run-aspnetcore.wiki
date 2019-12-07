@@ -4,5 +4,5 @@ and aimed to be a **Clean Architecture**, with applying **SOLID principles** in 
 Also implements **best practices** like **loosely-coupled, dependency-inverted** architecture and using **design patterns** such as **Dependency Injection**, logging, validation, exception handling, localization and so on.
 
 ***
-> You can check full repository documentations and step by step development of **100+ page eBook PDF** from here - **http://www.aspnetrun.com/Book**.
+> You can check full repository documentations and step by step development of **100+ page eBook PDF** from here - **http://www.aspnetrun.com/Discover**.
 ***
